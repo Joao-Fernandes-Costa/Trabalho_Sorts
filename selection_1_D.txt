@@ -1,0 +1,2 @@
+[-13805, 3724, 3945, 5371, 16190]
+O arquivo 1_D.txt deu 0.0 segundos para execução.
